@@ -11,9 +11,7 @@ import numpy as np
 from numpy.typing import NDArray
 
 
-def generate_road_profile(
-    num_points: int = 100, x_max: float = 80
-) -> tuple[NDArray[np.float64], NDArray[np.float64]]:
+def generate_road_profile(num_points: int = 100, x_max: float = 80) -> tuple[NDArray[np.float64], NDArray[np.float64]]:
     """
     Generate a road profile using a clothoid-like approximation.
 
